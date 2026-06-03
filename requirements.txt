@@ -1,0 +1,4 @@
+pandas
+pyecharts
+scikit-learn
+numpy
